@@ -4,7 +4,7 @@
 
 > *what makes some impressions remain tender?*
 
-**tender when pressed** is an ongoing interdisciplinary feminist research project exploring the bruise as a conceptual object for thinking about girlhood, embodiment, affect, memory, orientation, and time.
+**tender when pressed** is an ongoing interdisciplinary feminist research project exploring the bruise as a conceptual object for thinking about girlhood, embodiment, affect, orientation, recognition, and time.
 
 the project began with an image.
 
@@ -18,7 +18,7 @@ a bruise begins through contact but does not require an opening. it may become v
 
 the project asks whether this peculiar anatomy can help us think about experiences that matter without necessarily becoming wounds: impressions formed through growing up, being embodied, and being **girled** that may remain responsive long after the encounter itself has ended.
 
-## the central question
+## central question
 
 > **what makes some impressions remain tender?**
 
@@ -54,7 +54,7 @@ these are anatomical properties first and conceptual questions second.
 
 the project does not claim that emotional experience reproduces the biological mechanisms of physical bruising.
 
-a metaphor can illuminate an experience without becoming its mechanism.
+> **a metaphor can illuminate an experience without becoming its mechanism.**
 
 ## theoretical constellation
 
@@ -77,23 +77,44 @@ or, in the language that has survived every version of the project:
 
 ## where the project is now
 
-the first theoretical version was developed as a WST 421 honors contract at arizona state university.
+the first sustained theoretical version of *tender when pressed* was developed as a wst 421 honors contract at arizona state university.
 
-the project is now moving beyond the original course paper toward further work on feminist methodology, phenomenology, temporality, and potentially a small qualitative pilot centered on stories of girlhood.
+the project is now moving beyond the original course paper toward further work on feminist methodology, phenomenology, temporality, social reproduction, and potentially a small qualitative pilot centered on stories of girlhood.
 
-that future work begins from a methodological limit already present in the theory:
+one question has become increasingly difficult to avoid:
 
-> eventually, we have to ask the girls.
+> **why does the bruise matter?**
 
-any future research involving human participants will be developed only following appropriate methodological, ethical, and institutional review.
+and one possibility has become increasingly difficult to ignore:
+
+perhaps the answer has something to do with **time**.
+
+## next stage
+
+current areas of investigation include:
+
+- temporality and horizon
+- feminist phenomenological methodology
+- positionality
+- social reproduction and girling
+- recognition across different girlhoods
+- retrospective narration
+- embodied knowledge
+- the relationship between tenderness and futurity
+
+a future phenomenological pilot may eventually ask girls and women to narrate experiences of girlhood, not to search for predetermined “bruises,” but to test where the conceptual framework holds, where it fails, and what language participants themselves use instead.
+
+any research involving human participants will proceed only following appropriate methodological, ethical, and institutional review.
 
 ## project status
 
-**current stage:** theoretical development / methodology development
+**current stage:** theoretical development → methodology development
 
-**next questions:** temporality, horizon, feminist phenomenological method, positionality, and recognition across different girlhoods
+**origin:** wst 421 honors contract
 
-**future possibilities:** independent study, phenomenological pilot research, undergraduate research presentation, conference work, and expanded manuscript development
+**next phase:** independent study / feminist methodology
+
+**future possibilities:** phenomenological pilot research, undergraduate research presentation, conference work, and expanded manuscript development
 
 ---
 
